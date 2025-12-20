@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Explore Goa</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f3f4f6;
+        }
+
+        .header {
+            background-color: hsl(210, 96%, 28%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .back-btn {
+            color: #fbbf24;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .places {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        .place-card {
+            background-color: white;
+            width: 280px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .place-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .place-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .place-card h3 {
+            padding: 12px;
+            font-size: 20px;
+        }
+
+        .place-card p {
+            padding: 0 12px 15px;
+            font-size: 14px;
+            color: #555;
+        }
+        footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Explore Goa</h1>
+        <a href="index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <section class="places">
+
+        <div class="place-card">
+            <img src="https://plus.unsplash.com/premium_photo-1697730411634-5313371ad8fe?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Baga Beach">
+            <h3>Baga Beach</h3>
+            <p>One of the most famous beaches in Goa, known for nightlife and water sports.</p>
+        </div>
+
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1727192105609-941a5e745f92?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Fort Aguada">
+            <h3>Fort Aguada</h3>
+            <p>A historic Portuguese fort offering stunning sea views.</p>
+        </div>
+
+        <div class="place-card">
+            <img src="https://media.istockphoto.com/id/1157048446/photo/aerial-shot-of-the-beach-from-above-showing-sea-beach-mountain-and-a-coconut-plantation-goa.jpg?s=1024x1024&w=is&k=20&c=Fo51rHxVKWpxq3kzEnGdfbEIm42dHcree8Hyzo2Zj9A=" alt="Basilica of Bom Jesus">
+            <h3>Basilica of Bom Jesus</h3>
+            <p>A UNESCO World Heritage Site located in Old Goa.</p>
+        </div>
+
+    </section>
+    <footer>
+        <p>@ 2025 Dream Tourism.</p>
+    </footer>
+
+</body>
+
+</html>
