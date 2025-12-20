@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore Manali</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f3f4f6;
+    }
+
+    .header {
+      background-color:hsl(210, 96%, 28%);
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .back-btn {
+      color: #fbbf24;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .places {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 40px;
+      flex-wrap: wrap;
+    }
+
+    .place-card {
+      background-color: white;
+      width: 280px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .place-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .place-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .place-card h3 {
+      padding: 12px;
+      font-size: 20px;
+    }
+
+    .place-card p {
+      padding: 0 12px 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #1f2933;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <h1>Explore Manali</h1>
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </header>
+
+  <section class="places">
+
+    <div class="place-card">
+      <img src="https://media.istockphoto.com/id/1804577674/photo/amazing-early-morning-view-of-a-small-colorful-village-below-the-mountain-and-cloudy-sky-at.jpg?s=1024x1024&w=is&k=20&c=aO7DYN-MJMo8Iw_RjOyIa0U52GEwbC7vemuFJ2Df6pM=" alt="Solang Valley">
+      <h3>Solang Valley</h3>
+      <p>Famous for snow activities, paragliding, and scenic beauty.</p>
+    </div>
+
+    <div class="place-card">
+      <img src="https://media.istockphoto.com/id/1334792935/photo/hidimba-devi-or-hadimba-temple-manali.jpg?s=1024x1024&w=is&k=20&c=bG6kTZgFkgZ_RW2cjppVsfJFOnsM1nY5hdMmukuneeE=" alt="Hadimba Temple">
+      <h3>Hadimba Temple</h3>
+      <p>An ancient wooden temple surrounded by cedar forests.</p>
+    </div>
+
+    <div class="place-card">
+      <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2" alt="Rohtang Pass">
+      <h3>Rohtang Pass</h3>
+      <p>A high mountain pass offering breathtaking snow views.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2025 Dream Tour | Explore India
+  </footer>
+
+</body>
+</html>
